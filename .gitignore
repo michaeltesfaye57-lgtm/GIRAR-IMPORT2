@@ -1,0 +1,19 @@
+# GIRAR IMPORT — Deployment Ignore
+
+# Python scripts (not part of the web app)
+script.py
+*.pyc
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if ever used locally)
+node_modules/
